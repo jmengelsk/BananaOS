@@ -1,0 +1,9 @@
+{
+    "metadata": {
+    "schema_version": 1,
+    "repository": "https://github.com/jmengelsk/BananaOS",
+    "supported_devices": [
+      "m51"
+    ]
+  },  
+  "response": [
