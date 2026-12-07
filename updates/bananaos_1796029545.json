@@ -1,0 +1,37 @@
+{
+    "metadata": {
+    "schema_version": 1,
+    "repository": "https://github.com/jmengelsk/BananaOS",
+    "supported_devices": [
+      "m51"
+    ]
+  },  
+  "response": [
+    {
+      "datetime": 1796142125,
+      "device": "m51",
+      "filename": "BananaOS_6.6.6_m51-inc-1796142125.zip",
+      "id": "9c4a79d2637f8de76f81f3050b45d9bf7e6967071722c39678e49fe5ed86ee83",
+      "patch": "2026-10-05",
+      "size": 151961501,
+      "urls": [
+        "https://sourceforge.net/projects/bananaos/files/Samsung/6.x/inc/BananaOS_6.6.6_m51-inc-1796142125.zip/download"
+      ],
+      "version": "6.6.6-73da23f",
+      "incremental": 1796029545
+    },
+    {
+      "datetime": 1796142125,
+      "device": "m51",
+      "filename": "BananaOS_6.6.6_m51-1796142125.zip",
+      "id": "94632b4ec881ad76666a755160eebeb01404aa85e67b2eb91243e7b72257c83f",
+      "patch": "2026-10-05",
+      "size": 6203078918,
+      "urls": [
+        "https://sourceforge.net/projects/bananaos/files/Samsung/6.x/full/BananaOS_6.6.6_m51-1796142125.zip/download"
+      ],
+      "version": "6.6.6-73da23f",
+      "incremental": 0
+    }
+  ]
+}
