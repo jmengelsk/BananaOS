@@ -1,0 +1,17 @@
+• Base is OneUI 9.0 / A17 from S23
+
+ATTENTION:
+
+• AVB verification is activated  
+  to get rid off "verified boot error"
+  detection.
+
+BUT THAT MEANS:
+  MANUAL FLASHING OF WHATEVER KERNEL
+       WILL RESULT IN A BOOTLOOP
+
+
+Special note to the 
+"Godfather(s) of M51 Porting"
+• There is a difference between
+  "copying" and "modding+improving"
