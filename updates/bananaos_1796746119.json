@@ -1,0 +1,30 @@
+{
+  "response": [
+    {
+      "datetime": 1796752922,
+      "device": "m51",
+      "filename": "BananaOS_9.5.0-bf7b0a886_m51-1796752922.zip",
+      "id": "4cfb0f65662e7e607e65a444f19971ad4ee66f049789464a5e2f05d48c675fae",
+      "patch": "2026-10-05",
+      "size": 6347505879,
+      "urls": [
+         "https://sourceforge.net/projects/bananaos/files/Samsung/9.x/full/BananaOS_9.5.0-bf7b0a886_m51-1796752922.zip/download"
+      ],
+      "version": "9.5.0-bf7b0a886",
+      "incremental": 0
+    },
+    {
+      "datetime": 1796752922,
+      "device": "m51",
+      "filename": "BananaOS_9.5.0-bf7b0a886_m51-inc_1796746119-1796752922.zip",
+      "id": "155f29dc2b4e10f80f51936f99746d93c6bb08a08f215762c7771559c1343836",
+      "patch": "2026-10-05",
+      "size": 145284450,
+      "urls": [
+         "https://sourceforge.net/projects/bananaos/files/Samsung/9.x/inc/BananaOS_9.5.0-bf7b0a886_m51-inc_1796746119-1796752922.zip/download"
+      ],
+      "version": "9.5.0-bf7b0a886",
+      "incremental": 1796746119
+    }
+  ]
+}
