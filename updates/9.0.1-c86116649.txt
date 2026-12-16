@@ -1,0 +1,19 @@
+• Base is OneUI 9.0 / A17 from S23
+
+To improve performance and stability:
+
+• all 9.5 mods dropped  
+  they are not working reliable and
+  causing several problems
+
+• Kernel updated to latest Version
+• KernelSU_Next_v3.4.2-spoofed_33355-release
+
+Special note to the 🍌 Hater:
+  instead of accusing others of things
+        - you do yourself -
+  learn how to write clean code,
+  fix bugs and don't merge buggy 💩
+  
+  🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌
+  
