@@ -3,9 +3,7 @@
 
 • BananaOS 9.5.5 mod based on latest
   🍌 Hater Collection
-+ fixed Wireless DeX/SmartView Grey Screen
-+ unlocked 1080p60 negotiation
-+ added Microsoft Launcher
++ added Microsoft Authenticator
 
 🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌🍌
     🐒🐒 not eating their Bananas
